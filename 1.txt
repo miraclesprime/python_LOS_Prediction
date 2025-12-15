@@ -1,0 +1,37 @@
+this is the task description
+
+"I need assistance with a regression task using multiple advanced algorithms. The task is based on a public dataset.
+
+Key Requirements:
+- Expertise in Neural Networks, Gradient Boosting, Random Forest, SVM, kNN, and XGBoost. Aim: obtain the smallest possible RMSE, without using leakage columns.
+- Ability to preprocess and handle public datasets efficiently (MIMIC III dataset. I alresdy have the datasets).
+- Experience in evaluating and tuning regression models for optimal performance.
+- Knowledge of relevant libraries (e.g., TensorFlow, Scikit-learn, XGBoost).
+
+Ideal Skills:
+- Strong background in machine learning and statistics.
+- Proficiency in Python.
+- Previous experience with similar regression tasks.
+
+Looking for someone who can deliver accurate and efficient solutions."
+
+
+client is talking like this
+"
+ I have to share with you my notebook in .ipynb format and the MIMIC III dataset that I am using.
+
+so please find enclosed my attempted notebook, which is far from being perfect and have the best RMSE
+
+MichaelDG_Project2_v3.ipynb
+
+Please find now enclosed the datasets needed to do this:
+
+MIMIC_metadata_diagnose.csv
+mimic_patient_metadata.xlsx
+MIMIC_diagnoses.csv
+mimic_train.csv
+Xtest.csv
+
+And finally, the guide that guides you through what is really needed, The aim being to have the lowest RMSE in the test datasets for a kaggle competition
+
+guide2 (Copy).ipynb"

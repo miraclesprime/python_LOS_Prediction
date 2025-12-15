@@ -1,0 +1,41 @@
+Based on the task description in 1.txt, here's how to implement this ICU Length of Stay (LOS) prediction project:
+
+Implementation Steps:
+1. Data Preparation
+Load the MIMIC III datasets (mimic_train.csv, MIMIC_diagnoses.csv, MIMIC_metadata_diagnose.csv)
+Handle missing values and outliers
+Merge diagnosis codes and patient metadata
+Remove leakage columns (features that reveal the outcome)
+Normalize/scale features appropriately
+2. Feature Engineering
+Create clinical risk features from ICD-9 diagnosis codes
+Extract temporal patterns from vital signs
+Derive statistical features (mean, std, min, max) from measurements
+Age-based grouping and gender encoding
+Consider patient comorbidities from MIMIC_diagnoses.csv
+3. Target Transformation
+Handle the right-skewed LOS distribution (log transform or clipping)
+Use cross-validation to prevent data leakage
+4. Model Selection & Ensemble
+Build multiple models and combine them:
+
+Gradient Boosting: LightGBM, XGBoost, CatBoost
+Random Forest: For baseline comparison
+Neural Networks: TensorFlow/Keras
+SVM & kNN: For diversity
+Stacking: Use ElasticNet as meta-learner to combine predictions
+5. Hyperparameter Tuning
+Use Optuna or GridSearchCV for optimization
+Optimize for RMSE metric
+Use GroupKFold CV to handle multiple patient stays
+6. Evaluation & Submission
+Calculate RMSE on validation set
+Apply best model to Xtest.csv
+Format predictions matching sample_submission.csv
+Submit to Kaggle competition
+7. Optimization Tips
+Feature selection using permutation importance
+Ensemble methods typically outperform single models
+Profile code for computational bottlenecks
+Document which features matter most
+You already have the notebook template (MichaelDG_Project2_v3.ipynb) started—you can refine it by improving feature engineering and experimenting with different model combinations.
